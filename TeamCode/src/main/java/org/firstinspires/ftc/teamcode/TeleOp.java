@@ -19,7 +19,7 @@ public class TeleOp extends LinearOpMode {
     public void runOpMode() {
         waitForStart();
 
-        Motor motor = new Motor(hardwareMap, "motor", Motor.GoBILDA.RPM_312);
+        Motor motor = new Motor(hardwareMap, "motor");
         motor.stopAndResetEncoder();
 
         PIDController pidController = new PIDController(0.2,0.1,0.1);
